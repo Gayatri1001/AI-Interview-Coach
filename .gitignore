@@ -1,8 +1,47 @@
-venv/
+
+# Python
 __pycache__/
-*.pyc
-.env
+*.py[cod]
 .pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
 .vscode/
 .idea/
+
+# Logs
+*.log
+
+# ChromaDB
+chroma_db/
+
+# Uploaded files
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Personal project notes
 PrjDocIntro.txt
+TO DO.docx
+TODO List.txt
+~$*.docx
+
+# Local development scripts
+accept_candidate_invitation_helper.py
+reset_test_password.py
+list_gemini_models.py
+test_gemini.py
+test_embeddings.py
+test_rag.py
+test_tool_calling.py

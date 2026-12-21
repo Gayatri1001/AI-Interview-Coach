@@ -1,5 +1,6 @@
 from fastapi import FastAPI
-from app.routers import home
+from app.routers import home, auth
+import app.models
 
 
 app = FastAPI(
@@ -8,4 +9,4 @@ app = FastAPI(
 )
 
 app.include_router(home.router)
-
+app.include_router(auth.router)
